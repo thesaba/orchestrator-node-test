@@ -1,3 +1,6 @@
+// This branch fails at startup on purpose: a deploy of it must roll back by itself.
+console.error('Deliberate startup failure (broken branch).')
+process.exit(1)
 const fs = require('fs')
 const path = require('path')
 const express = require('express')
